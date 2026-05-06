@@ -1,0 +1,9 @@
+ce2ff87da344a91f6d6fb99c0a70e396 *DESCRIPTION
+898cdfd969eb285b5c0ef83a3625df7c *NAMESPACE
+9e5855779ef31c9c19e3b8eb764c8d42 *R/SL.R
+8d7bf77a9d8b7f38a63d9ccfa4c3cf69 *R/family.R
+f97ca1aa66b177396ef0ddac64102604 *README.md
+d2fadf00fee5543ffd46df32b4effb6f *man/SL.glmnet.extra.Rd
+956856c24d19dfb669693f1347d137d8 *man/binomial_extra.Rd
+23533f4645b477907a0fcd51314c42c3 *man/poisson_extra.Rd
+734b083bc997fa341e48ba02d961ff26 *man/screen.glmnet.extra.Rd
